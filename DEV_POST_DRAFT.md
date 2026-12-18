@@ -50,6 +50,12 @@ fed straight into the ranking prompt.*
 `fetch_detail` → rank (chat). The second chat span is where the 706k input
 tokens land.*
 
+![Sentry timeline: fixed run, 1.7K tokens, Gatekeeper → chat → fetch_competitions (fixed) → fetch_detail → chat](https://raw.githubusercontent.com/sandirumput/gatekeeper-sentry-agent/main/screenshots/sentry-trace-fixed-timeline.png)
+
+*The fixed run, same timeline shape: 2 LLM calls, **1.7K total tokens**
+(1,007 input). `fetch_competitions` now returns the compact top-10 summary
+instead of the raw dump — same agent, same tools, 701× less input.*
+
 ## What the traces showed
 
 Same agent, same model, same day (18 Dec 2026), two modes. The only
