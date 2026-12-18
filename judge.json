@@ -1,0 +1,15 @@
+{
+  "cutoff": null,
+  "deadline_exception": false,
+  "deadline_wib": "2026-12-28 14:59",
+  "estimated_rank": 3,
+  "estimated_score": null,
+  "exception_reason": "",
+  "hours_to_deadline": 243,
+  "judge_basis": "Re-judge 18 Dec vs top entries / paid band (3 paid): live Sentry traces both modes (buggy 706,489 input empty pick trace 2ef90835b0ce4966acb9cfcad53d8a00; fixed 1,007 input valid pick trace 8bc2f5b60c3046dda4b0b1a45216711f), buggy 709K screenshots (transcript+timeline) in public repo, demo video hosted in repo, DEV draft complete with links. Bigger real token-waste number (701x) than known top entries (~36k story). Weakness: no fixed-run screenshot yet (PDFs both buggy), so est rank 3 at paid-band edge, not higher. Capture fixed screenshot before publish to strengthen.",
+  "live_score": null,
+  "paid_places": 3,
+  "restore_slot_reserved": false,
+  "slug": "sentry-agent-tracing-dev",
+  "verdict": "IN_PAID_BAND"
+}

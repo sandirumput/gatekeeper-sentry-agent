@@ -1,0 +1,24 @@
+{
+  "mode": "fixed",
+  "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+  "totals": {
+    "input": 1007,
+    "output": 749,
+    "calls": 2
+  },
+  "plan": "I will filter bounties by the ratio of current submissions to paid spots, prioritizing those with a ratio below 2:1 and a submission count low enough to indicate the review queue isn't saturated. Then, I will cross-reference the remaining options with my specific tech stack expertise to select the s",
+  "pick": "bounty-contributed-daily-20261215-0800,175.00,46",
+  "broken_tool": {
+    "success": false,
+    "error": [
+      {
+        "message": "no competition desk-spec-rego-99999999"
+      }
+    ]
+  },
+  "dsn_set": true,
+  "trace_id": "8bc2f5b60c3046dda4b0b1a45216711f",
+  "conversation_id": "gatekeeper-fixed-1797569614",
+  "org": "freelancer-h9",
+  "project": "gatekeeper-agent"
+}

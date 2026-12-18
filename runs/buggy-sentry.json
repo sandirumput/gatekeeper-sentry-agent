@@ -1,0 +1,24 @@
+{
+  "mode": "buggy",
+  "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+  "totals": {
+    "input": 706489,
+    "output": 2617,
+    "calls": 2
+  },
+  "plan": "I will filter the bounty list by \"Open\" status and sort ascending by the ratio of current submissions to paid winners, prioritizing bounties where this ratio is closest to 1:1. I will then select the highest-paying bounty in that filtered set that matches my tech stack and has a clear, unambiguous s",
+  "pick": "",
+  "broken_tool": {
+    "success": false,
+    "error": [
+      {
+        "message": "no competition desk-spec-rego-99999999"
+      }
+    ]
+  },
+  "dsn_set": true,
+  "trace_id": "2ef90835b0ce4966acb9cfcad53d8a00",
+  "conversation_id": "gatekeeper-buggy-1797569542",
+  "org": "freelancer-h9",
+  "project": "gatekeeper-agent"
+}
